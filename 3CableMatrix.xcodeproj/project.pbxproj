@@ -3,50 +3,122 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		74104D552F432E7400D5181F /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = 74104D542F432E7400D5181F /* AppsFlyerLib-Static */; };
+		74CBBD212F45D392005E762E /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = 74CBBD202F45D392005E762E /* OneSignalFramework */; };
+		74CBBE072F464719005E762E /* Cable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDDB2F464719005E762E /* Cable.swift */; };
+		74CBBE082F464719005E762E /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDDC2F464719005E762E /* Color+Extensions.swift */; };
+		74CBBE092F464719005E762E /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDDD2F464719005E762E /* Storage.swift */; };
+		74CBBE0A2F464719005E762E /* AddCableViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDDF2F464719005E762E /* AddCableViewModel.swift */; };
+		74CBBE0B2F464719005E762E /* CableAnalyticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE02F464719005E762E /* CableAnalyticsViewModel.swift */; };
+		74CBBE0C2F464719005E762E /* CableCollectionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE12F464719005E762E /* CableCollectionsViewModel.swift */; };
+		74CBBE0D2F464719005E762E /* CableDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE22F464719005E762E /* CableDetailViewModel.swift */; };
+		74CBBE0E2F464719005E762E /* CableMatrixViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE32F464719005E762E /* CableMatrixViewModel.swift */; };
+		74CBBE0F2F464719005E762E /* CableSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE42F464719005E762E /* CableSearchViewModel.swift */; };
+		74CBBE102F464719005E762E /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE62F464719005E762E /* Extensions.swift */; };
+		74CBBE112F464719005E762E /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE72F464719005E762E /* LoaderViewController.swift */; };
+		74CBBE122F464719005E762E /* OneSignalIDChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE82F464719005E762E /* OneSignalIDChecker.swift */; };
+		74CBBE132F464719005E762E /* OneSignalManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDE92F464719005E762E /* OneSignalManager.swift */; };
+		74CBBE142F464719005E762E /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDEA2F464719005E762E /* PersistenceManager.swift */; };
+		74CBBE152F464719005E762E /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDEB2F464719005E762E /* SaveService.swift */; };
+		74CBBE162F464719005E762E /* WebViewContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDEC2F464719005E762E /* WebViewContainer.swift */; };
+		74CBBE172F464719005E762E /* AddCableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDEE2F464719005E762E /* AddCableView.swift */; };
+		74CBBE182F464719005E762E /* CableAnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDEF2F464719005E762E /* CableAnalyticsView.swift */; };
+		74CBBE192F464719005E762E /* CableCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF02F464719005E762E /* CableCardView.swift */; };
+		74CBBE1A2F464719005E762E /* CableCollectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF12F464719005E762E /* CableCollectionsView.swift */; };
+		74CBBE1B2F464719005E762E /* CableDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF22F464719005E762E /* CableDetailView.swift */; };
+		74CBBE1C2F464719005E762E /* CableMatrixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF32F464719005E762E /* CableMatrixView.swift */; };
+		74CBBE1D2F464719005E762E /* CableSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF42F464719005E762E /* CableSearchView.swift */; };
+		74CBBE1E2F464719005E762E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF52F464719005E762E /* HomeView.swift */; };
+		74CBBE1F2F464719005E762E /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF62F464719005E762E /* OnboardingView.swift */; };
+		74CBBE202F464719005E762E /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF72F464719005E762E /* RootView.swift */; };
+		74CBBE212F464719005E762E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF82F464719005E762E /* SettingsView.swift */; };
+		74CBBE222F464719005E762E /* ViewHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDF92F464719005E762E /* ViewHelpers.swift */; };
+		74CBBE232F464719005E762E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDFC2F464719005E762E /* AppDelegate.swift */; };
+		74CBBE242F464719005E762E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBDFE2F464719005E762E /* ContentView.swift */; };
+		74CBBE252F464719005E762E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBE042F464719005E762E /* SceneDelegate.swift */; };
+		74CBBE262F464719005E762E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBBE052F464719005E762E /* ViewController.swift */; };
+		74CBBE272F464719005E762E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74CBBDFD2F464719005E762E /* Assets.xcassets */; };
+		74CBBE292F464719005E762E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74CBBE012F464719005E762E /* LaunchScreen.storyboard */; };
+		74CBBE2A2F464719005E762E /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74CBBE032F464719005E762E /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		4ADD7AB79E1DADC9998A841A /* Pods-3CableMatrix.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-3CableMatrix.release.xcconfig"; path = "Target Support Files/Pods-3CableMatrix/Pods-3CableMatrix.release.xcconfig"; sourceTree = "<group>"; };
 		746E00882F3E26A200482CD3 /* 3CableMatrix.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 3CableMatrix.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		74CBBDDB2F464719005E762E /* Cable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cable.swift; sourceTree = "<group>"; };
+		74CBBDDC2F464719005E762E /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		74CBBDDD2F464719005E762E /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		74CBBDDF2F464719005E762E /* AddCableViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCableViewModel.swift; sourceTree = "<group>"; };
+		74CBBDE02F464719005E762E /* CableAnalyticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableAnalyticsViewModel.swift; sourceTree = "<group>"; };
+		74CBBDE12F464719005E762E /* CableCollectionsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableCollectionsViewModel.swift; sourceTree = "<group>"; };
+		74CBBDE22F464719005E762E /* CableDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableDetailViewModel.swift; sourceTree = "<group>"; };
+		74CBBDE32F464719005E762E /* CableMatrixViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableMatrixViewModel.swift; sourceTree = "<group>"; };
+		74CBBDE42F464719005E762E /* CableSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableSearchViewModel.swift; sourceTree = "<group>"; };
+		74CBBDE62F464719005E762E /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		74CBBDE72F464719005E762E /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		74CBBDE82F464719005E762E /* OneSignalIDChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneSignalIDChecker.swift; sourceTree = "<group>"; };
+		74CBBDE92F464719005E762E /* OneSignalManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneSignalManager.swift; sourceTree = "<group>"; };
+		74CBBDEA2F464719005E762E /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		74CBBDEB2F464719005E762E /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		74CBBDEC2F464719005E762E /* WebViewContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewContainer.swift; sourceTree = "<group>"; };
+		74CBBDEE2F464719005E762E /* AddCableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCableView.swift; sourceTree = "<group>"; };
+		74CBBDEF2F464719005E762E /* CableAnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableAnalyticsView.swift; sourceTree = "<group>"; };
+		74CBBDF02F464719005E762E /* CableCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableCardView.swift; sourceTree = "<group>"; };
+		74CBBDF12F464719005E762E /* CableCollectionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableCollectionsView.swift; sourceTree = "<group>"; };
+		74CBBDF22F464719005E762E /* CableDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableDetailView.swift; sourceTree = "<group>"; };
+		74CBBDF32F464719005E762E /* CableMatrixView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableMatrixView.swift; sourceTree = "<group>"; };
+		74CBBDF42F464719005E762E /* CableSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableSearchView.swift; sourceTree = "<group>"; };
+		74CBBDF52F464719005E762E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		74CBBDF62F464719005E762E /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		74CBBDF72F464719005E762E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		74CBBDF82F464719005E762E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		74CBBDF92F464719005E762E /* ViewHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewHelpers.swift; sourceTree = "<group>"; };
+		74CBBDFB2F464719005E762E /* 3CableMatrix.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = 3CableMatrix.entitlements; sourceTree = "<group>"; };
+		74CBBDFC2F464719005E762E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		74CBBDFD2F464719005E762E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74CBBDFE2F464719005E762E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74CBBDFF2F464719005E762E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		74CBBE002F464719005E762E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		74CBBE022F464719005E762E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		74CBBE042F464719005E762E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		74CBBE052F464719005E762E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		A2A85DEDE48FDDEEB8209D54 /* Pods-3CableMatrix.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-3CableMatrix.debug.xcconfig"; path = "Target Support Files/Pods-3CableMatrix/Pods-3CableMatrix.debug.xcconfig"; sourceTree = "<group>"; };
+		F20C12AC0DAE502C3FF4BE10 /* Pods_3CableMatrix.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_3CableMatrix.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		746E009A2F3E26A200482CD3 /* Exceptions for "3CableMatrix" folder in "3CableMatrix" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 746E00872F3E26A200482CD3 /* 3CableMatrix */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		746E008A2F3E26A200482CD3 /* 3CableMatrix */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				746E009A2F3E26A200482CD3 /* Exceptions for "3CableMatrix" folder in "3CableMatrix" target */,
-			);
-			path = 3CableMatrix;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		746E00852F3E26A200482CD3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74CBBD212F45D392005E762E /* OneSignalFramework in Frameworks */,
+				74104D552F432E7400D5181F /* AppsFlyerLib-Static in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4F839D42584B3BA92969F3BF /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A2A85DEDE48FDDEEB8209D54 /* Pods-3CableMatrix.debug.xcconfig */,
+				4ADD7AB79E1DADC9998A841A /* Pods-3CableMatrix.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		746E007F2F3E26A200482CD3 = {
 			isa = PBXGroup;
 			children = (
-				746E008A2F3E26A200482CD3 /* 3CableMatrix */,
+				74CBBE062F464719005E762E /* 3CableMatrix */,
 				746E00892F3E26A200482CD3 /* Products */,
+				4F839D42584B3BA92969F3BF /* Pods */,
+				B372FBAD84C0A12DA33CA9AD /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +130,90 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		74CBBDDE2F464719005E762E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				74CBBDDB2F464719005E762E /* Cable.swift */,
+				74CBBDDC2F464719005E762E /* Color+Extensions.swift */,
+				74CBBDDD2F464719005E762E /* Storage.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		74CBBDE52F464719005E762E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				74CBBDDF2F464719005E762E /* AddCableViewModel.swift */,
+				74CBBDE02F464719005E762E /* CableAnalyticsViewModel.swift */,
+				74CBBDE12F464719005E762E /* CableCollectionsViewModel.swift */,
+				74CBBDE22F464719005E762E /* CableDetailViewModel.swift */,
+				74CBBDE32F464719005E762E /* CableMatrixViewModel.swift */,
+				74CBBDE42F464719005E762E /* CableSearchViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		74CBBDED2F464719005E762E /* StartSetuping */ = {
+			isa = PBXGroup;
+			children = (
+				74CBBDE62F464719005E762E /* Extensions.swift */,
+				74CBBDE72F464719005E762E /* LoaderViewController.swift */,
+				74CBBDE82F464719005E762E /* OneSignalIDChecker.swift */,
+				74CBBDE92F464719005E762E /* OneSignalManager.swift */,
+				74CBBDEA2F464719005E762E /* PersistenceManager.swift */,
+				74CBBDEB2F464719005E762E /* SaveService.swift */,
+				74CBBDEC2F464719005E762E /* WebViewContainer.swift */,
+			);
+			path = StartSetuping;
+			sourceTree = "<group>";
+		};
+		74CBBDFA2F464719005E762E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				74CBBDED2F464719005E762E /* StartSetuping */,
+				74CBBDEE2F464719005E762E /* AddCableView.swift */,
+				74CBBDEF2F464719005E762E /* CableAnalyticsView.swift */,
+				74CBBDF02F464719005E762E /* CableCardView.swift */,
+				74CBBDF12F464719005E762E /* CableCollectionsView.swift */,
+				74CBBDF22F464719005E762E /* CableDetailView.swift */,
+				74CBBDF32F464719005E762E /* CableMatrixView.swift */,
+				74CBBDF42F464719005E762E /* CableSearchView.swift */,
+				74CBBDF52F464719005E762E /* HomeView.swift */,
+				74CBBDF62F464719005E762E /* OnboardingView.swift */,
+				74CBBDF72F464719005E762E /* RootView.swift */,
+				74CBBDF82F464719005E762E /* SettingsView.swift */,
+				74CBBDF92F464719005E762E /* ViewHelpers.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		74CBBE062F464719005E762E /* 3CableMatrix */ = {
+			isa = PBXGroup;
+			children = (
+				74CBBDDE2F464719005E762E /* Models */,
+				74CBBDE52F464719005E762E /* ViewModels */,
+				74CBBDFA2F464719005E762E /* Views */,
+				74CBBDFB2F464719005E762E /* 3CableMatrix.entitlements */,
+				74CBBDFC2F464719005E762E /* AppDelegate.swift */,
+				74CBBDFD2F464719005E762E /* Assets.xcassets */,
+				74CBBDFE2F464719005E762E /* ContentView.swift */,
+				74CBBDFF2F464719005E762E /* Info.plist */,
+				74CBBE012F464719005E762E /* LaunchScreen.storyboard */,
+				74CBBE032F464719005E762E /* Main.storyboard */,
+				74CBBE042F464719005E762E /* SceneDelegate.swift */,
+				74CBBE052F464719005E762E /* ViewController.swift */,
+			);
+			path = 3CableMatrix;
+			sourceTree = "<group>";
+		};
+		B372FBAD84C0A12DA33CA9AD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F20C12AC0DAE502C3FF4BE10 /* Pods_3CableMatrix.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +221,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 746E009B2F3E26A200482CD3 /* Build configuration list for PBXNativeTarget "3CableMatrix" */;
 			buildPhases = (
+				EAF13471E4614C3C69079D51 /* [CP] Check Pods Manifest.lock */,
 				746E00842F3E26A200482CD3 /* Sources */,
 				746E00852F3E26A200482CD3 /* Frameworks */,
 				746E00862F3E26A200482CD3 /* Resources */,
@@ -73,12 +230,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				746E008A2F3E26A200482CD3 /* 3CableMatrix */,
-			);
 			name = 3CableMatrix;
-			packageProductDependencies = (
-			);
 			productName = 3CableMatrix;
 			productReference = 746E00882F3E26A200482CD3 /* 3CableMatrix.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +251,7 @@
 				};
 			};
 			buildConfigurationList = 746E00832F3E26A200482CD3 /* Build configuration list for PBXProject "3CableMatrix" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +259,10 @@
 				Base,
 			);
 			mainGroup = 746E007F2F3E26A200482CD3;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			packageReferences = (
+				74104D532F432E7300D5181F /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+				74CBBD1F2F45D392005E762E /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */,
+			);
 			productRefGroup = 746E00892F3E26A200482CD3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,81 +277,178 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74CBBE272F464719005E762E /* Assets.xcassets in Resources */,
+				74CBBE292F464719005E762E /* LaunchScreen.storyboard in Resources */,
+				74CBBE2A2F464719005E762E /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		EAF13471E4614C3C69079D51 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-3CableMatrix-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		746E00842F3E26A200482CD3 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74CBBE072F464719005E762E /* Cable.swift in Sources */,
+				74CBBE082F464719005E762E /* Color+Extensions.swift in Sources */,
+				74CBBE092F464719005E762E /* Storage.swift in Sources */,
+				74CBBE0A2F464719005E762E /* AddCableViewModel.swift in Sources */,
+				74CBBE0B2F464719005E762E /* CableAnalyticsViewModel.swift in Sources */,
+				74CBBE0C2F464719005E762E /* CableCollectionsViewModel.swift in Sources */,
+				74CBBE0D2F464719005E762E /* CableDetailViewModel.swift in Sources */,
+				74CBBE0E2F464719005E762E /* CableMatrixViewModel.swift in Sources */,
+				74CBBE0F2F464719005E762E /* CableSearchViewModel.swift in Sources */,
+				74CBBE102F464719005E762E /* Extensions.swift in Sources */,
+				74CBBE112F464719005E762E /* LoaderViewController.swift in Sources */,
+				74CBBE122F464719005E762E /* OneSignalIDChecker.swift in Sources */,
+				74CBBE132F464719005E762E /* OneSignalManager.swift in Sources */,
+				74CBBE142F464719005E762E /* PersistenceManager.swift in Sources */,
+				74CBBE152F464719005E762E /* SaveService.swift in Sources */,
+				74CBBE162F464719005E762E /* WebViewContainer.swift in Sources */,
+				74CBBE172F464719005E762E /* AddCableView.swift in Sources */,
+				74CBBE182F464719005E762E /* CableAnalyticsView.swift in Sources */,
+				74CBBE192F464719005E762E /* CableCardView.swift in Sources */,
+				74CBBE1A2F464719005E762E /* CableCollectionsView.swift in Sources */,
+				74CBBE1B2F464719005E762E /* CableDetailView.swift in Sources */,
+				74CBBE1C2F464719005E762E /* CableMatrixView.swift in Sources */,
+				74CBBE1D2F464719005E762E /* CableSearchView.swift in Sources */,
+				74CBBE1E2F464719005E762E /* HomeView.swift in Sources */,
+				74CBBE1F2F464719005E762E /* OnboardingView.swift in Sources */,
+				74CBBE202F464719005E762E /* RootView.swift in Sources */,
+				74CBBE212F464719005E762E /* SettingsView.swift in Sources */,
+				74CBBE222F464719005E762E /* ViewHelpers.swift in Sources */,
+				74CBBE232F464719005E762E /* AppDelegate.swift in Sources */,
+				74CBBE242F464719005E762E /* ContentView.swift in Sources */,
+				74CBBE252F464719005E762E /* SceneDelegate.swift in Sources */,
+				74CBBE262F464719005E762E /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		74CBBE012F464719005E762E /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74CBBE002F464719005E762E /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		74CBBE032F464719005E762E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74CBBE022F464719005E762E /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		746E009C2F3E26A200482CD3 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A2A85DEDE48FDDEEB8209D54 /* Pods-3CableMatrix.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 3CableMatrix/3CableMatrix.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 3CableMatrix/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Rico Blaze";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-CableMatrix";
+				PRODUCT_BUNDLE_IDENTIFIER = com.23ricoblaze.predg;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		746E009D2F3E26A200482CD3 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4ADD7AB79E1DADC9998A841A /* Pods-3CableMatrix.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 3CableMatrix/3CableMatrix.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 3CableMatrix/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Rico Blaze";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-CableMatrix";
+				PRODUCT_BUNDLE_IDENTIFIER = com.23ricoblaze.predg;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -341,6 +593,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		74104D532F432E7300D5181F /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.8;
+			};
+		};
+		74CBBD1F2F45D392005E762E /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-XCFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.4.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		74104D542F432E7400D5181F /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 74104D532F432E7300D5181F /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+		74CBBD202F45D392005E762E /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 74CBBD1F2F45D392005E762E /* XCRemoteSwiftPackageReference "OneSignal-XCFramework" */;
+			productName = OneSignalFramework;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 746E00802F3E26A200482CD3 /* Project object */;
 }

@@ -2,18 +2,27 @@
 //  AppDelegate.swift
 //  3CableMatrix
 //
-//  Created by Роман Главацкий on 12.02.2026.
+//  Created by Toby Grosss on 12.02.2026.
 //
 
 import UIKit
+import AppsFlyerLib
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
-
+    var restrictRotation: UIInterfaceOrientationMask = .all
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        // Override point for customization after application launch.
+        OneSignalManager.shared.storeLaunchOptions(launchOptions)
+
+        AppsFlyerLib.shared().appsFlyerDevKey = "jR8gSGxZ6opvTDcU8evXHa"
+        AppsFlyerLib.shared().appleAppID = "6759246208"
+        AppsFlyerLib.shared().delegate = self
+        AppsFlyerLib.shared().isDebug = false
+        AppsFlyerLib.shared().disableAdvertisingIdentifier = true
+        AppsFlyerLib.shared().start()
+
         return true
     }
 
